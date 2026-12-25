@@ -20,7 +20,7 @@ export const CONTACT: Record<Language, ContactText> = {
             cv: "CV",
             cvLink: "PDF, in French",
             basedIn: "Based in",
-            city: "Bordeaux, France",
+            city: "France",
       },
       pt: {
             title: "Contato",
@@ -28,8 +28,8 @@ export const CONTACT: Record<Language, ContactText> = {
             languages: "Respondo em francês ou português.",
             cv: "Currículo",
             cvLink: "PDF, em francês",
-            basedIn: "Baseado em",
-            city: "Bordeaux, França",
+            basedIn: "Baseado na",
+            city: "França",
       },
       fr: {
             title: "Contact",
@@ -37,7 +37,7 @@ export const CONTACT: Record<Language, ContactText> = {
             languages: "Je réponds en français ou en portugais.",
             cv: "CV",
             cvLink: "PDF, en français",
-            basedIn: "Basé à",
-            city: "Bordeaux, France",
+            basedIn: "Basé en",
+            city: "France",
       },
 };

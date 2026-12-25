@@ -4,12 +4,12 @@ import { TRANSLATIONS } from '@/data/translations';
 const languages = ['fr', 'pt', 'en'] as const;
 
 // Since 31/10/2026 the two facts under the About section are words only, and the languages say what the CV says
-// (public/cv/CV_Sammy_K_Magbo.pdf): French native, Portuguese bilingual, Swahili and Lingala fluent, English for
-// technical reading.
+// (public/cv/CV_Sammy_K_Magbo.pdf, the general CV of 25/12/2026): French and Portuguese native, English for technical
+// reading.
 const LEVELS = {
-  fr: ['français (langue maternelle)', 'portugais (bilingue)', 'swahili et lingala (courant)', 'anglais (lecture technique)'],
-  pt: ['francês (língua materna)', 'português (bilíngue)', 'suaíli e lingala (fluente)', 'inglês (leitura técnica)'],
-  en: ['French (native)', 'Portuguese (bilingual)', 'Swahili and Lingala (fluent)', 'English (technical reading)'],
+  fr: ['français et portugais (langues maternelles)', 'anglais (lecture technique)'],
+  pt: ['francês e português (línguas maternas)', 'inglês (leitura técnica)'],
+  en: ['French and Portuguese (native)', 'English (technical reading)'],
 };
 
 describe('the facts of the About section', () => {

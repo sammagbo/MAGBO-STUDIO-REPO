@@ -24,9 +24,9 @@ export interface Experience {
 }
 
 export const EXPERIENCE: Experience[] = [
-      { id: 'aefe', company: 'Lycée Molière (AEFE)', location: 'Rio de Janeiro, BR', period: '09/2020 — 09/2026' },
-      { id: 'sedeics', company: 'Governo do Estado do Rio de Janeiro (SEDEICS)', location: 'Rio de Janeiro, BR', period: '05/2022 — 01/2026' },
-      { id: 'noceci', company: 'Noceci-Viagens', location: 'Rio de Janeiro, BR', period: '04/2022 — 08/2025' },
+      { id: 'aefe', company: 'Lycée International Français Molière de Rio de Janeiro (AEFE)', location: 'Rio de Janeiro, BR', period: '09/2020 — 09/2026' },
+      { id: 'sedeics', company: 'Governo do Estado do Rio de Janeiro (SEDEICS)', location: 'Rio de Janeiro, BR', period: '03/2022 — 01/2026' },
+      { id: 'noceci', company: 'Noceci-Viagens', location: 'Rio de Janeiro, BR', period: '05/2022 — 12/2023' },
       { id: 'cl20', company: 'C.L. 2.0', location: 'Rio de Janeiro, BR', period: '01/2018 — 09/2020' },
       { id: 'maori', company: 'MAORI do Brasil', location: 'Rio de Janeiro, BR', period: '04/2012 — 05/2017' },
 ];
