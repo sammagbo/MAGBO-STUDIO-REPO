@@ -31,7 +31,6 @@ export const PARCOURS: Record<Language, ParcoursText> = {
                               "At the projects office, support for micro-entrepreneurs to regularize their business and get an interest-free public loan.",
                               "Referral of young people to the free courses of Instituto PROA, through organizations that help young people and migrants.",
                               "In the IT team, leadership of the PDTIC, the IT master plan that every state secretariat had to submit, until its publication in the state's Official Gazette.",
-                              "Launch of the secretariat's IT network mapping.",
                         ],
                   },
                   noceci: {
@@ -71,7 +70,6 @@ export const PARCOURS: Record<Language, ParcoursText> = {
                               "No escritório de projetos, acompanhamento de microempreendedores para se regularizarem e obterem um crédito público sem juros.",
                               "Encaminhamento de jovens para os cursos gratuitos do Instituto PROA, por meio de associações de apoio a jovens e a migrantes.",
                               "Na equipe de TI, liderança do PDTIC, o plano diretor de TI que cada secretaria do Estado tinha de entregar, até sua publicação no Diário Oficial.",
-                              "Início do mapeamento da rede de TI da secretaria.",
                         ],
                   },
                   noceci: {
@@ -111,7 +109,6 @@ export const PARCOURS: Record<Language, ParcoursText> = {
                               "Au bureau de projets, accompagnement de micro-entrepreneurs vers la régularisation et un crédit public à taux zéro.",
                               "Orientation de jeunes vers les formations gratuites de l'Instituto PROA, en passant par des associations d'aide aux jeunes et aux migrants.",
                               "À l'équipe informatique, pilotage du PDTIC, le schéma directeur informatique que chaque secrétariat de l'État devait remettre, jusqu'à sa publication au Journal officiel.",
-                              "Lancement de la cartographie du réseau informatique du secrétariat.",
                         ],
                   },
                   noceci: {
