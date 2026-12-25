@@ -1191,6 +1191,8 @@
     [3,3,"e28a447c811cf1a6e6814aed2262bf77bf1af27e","2026-10-31T14:39:59+01:00",6,"feat","about","give the two facts in words only, with the languages of the CV","Claude"],
     [3,3,"cb9989655da1edd118432c49d02c6ea4a10364aa","2026-10-31T14:45:33+01:00",0,"merge","","Merge pull request #31 from sammagbo/feat/about-portrait",""],
     [3,3,"40e44d31d283f7160367a040f075094482c4f705","2026-10-31T20:43:17+01:00",2,"chore","","remove two old photos that nothing uses","Claude"],
-    [3,3,"51f00670ca2c0e061ae7d86df583a239bbdc09c2","2026-10-31T20:52:33+01:00",0,"merge","","Merge pull request #32 from sammagbo/chore/remove-old-photos",""]
+    [3,3,"51f00670ca2c0e061ae7d86df583a239bbdc09c2","2026-10-31T20:52:33+01:00",0,"merge","","Merge pull request #32 from sammagbo/chore/remove-old-photos",""],
+    [3,3,"c30c185ea9881f6b5a1d4ce69ba795204e4df884","2026-12-25T17:58:32+01:00",9,"fix","site","correct the job dates, replace Bordeaux with France and offer the general CV","Claude"],
+    [3,3,"b1322d5f44bfb24bbf733201eca1ab75c1a86ffb","2026-12-25T18:00:18+01:00",0,"merge","","Merge pull request #33 from sammagbo/fix/dates-and-public-cv",""]
   ]
 }
